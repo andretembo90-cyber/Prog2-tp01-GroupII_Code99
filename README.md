@@ -105,7 +105,7 @@ O projecto é desenvolvido por uma equipa de programadores com foco na aprendiza
 |---|---|---|
 | Head Developer | André T. Fernando | Blue_Ice99 |
 | Sub-Head Developer | Adelino S. Sapalo | — |
-| Sub-Head Developer | A definir | — |
+| Sub-Head Developer | Valdemar Da Cruz | — |
 
 ### Responsabilidades da Equipa
 
