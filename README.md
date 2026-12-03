@@ -136,11 +136,23 @@ A nossa equipa acredita que os melhores resultados são alcançados através da 
 
 ##  Estrutura Inicial do Repositório
 
-```text
+O nome do projecto é o da competição, sem espaços nem acentos: `QuizConhecimento`.
 
 ```
-
----
+prog2-tp01-grupoXX-casoA/
+├── README.md
+├── .gitignore              (modelo "VisualStudio" do GitHub)
+├── docs/
+│   ├── acordo-equipa.md
+│   └── diagrama-classes.png
+└── src/
+    └── TacaFutebol/
+        ├── TacaFutebol.csproj
+        ├── Program.cs
+        ├── Modelos/        (Pessoa, subclasses, Equipa, confronto)
+        ├── Excecoes/       (CompeticaoException e subclasses)
+        └── Servicos/       (Torneio, Campeonato ou Liga)
+```
 
 ## Plano de Desenvolvimento
 
