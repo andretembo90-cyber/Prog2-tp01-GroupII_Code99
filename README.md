@@ -104,7 +104,7 @@ O projecto é desenvolvido por uma equipa de programadores com foco na aprendiza
 | Função | Desenvolvedor | Identificação |
 |---|---|---|
 | Head Developer | André T. Fernando | Blue_Ice99 |
-| Sub-Head Developer | Adelino S. Sapalo | — |
+| Sub-Head Developer | Adelino S. Sapalo | Super Papoite |
 | Sub-Head Developer | Valdemar Da Cruz | — |
 
 ### Responsabilidades da Equipa
