@@ -1,4 +1,4 @@
-# Regras do projecto em grupo
+# Regras e Conceitos a seguir para concepção tp01_GroupII_Code99
 
 ## Tema do nosso trabalho
 
