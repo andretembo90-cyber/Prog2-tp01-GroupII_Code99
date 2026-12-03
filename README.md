@@ -62,7 +62,7 @@ O funcionamento do Quiz será organizado nas seguintes etapas:
 
 ---
 
-## 💻 Tecnologias e Conceitos
+##  Tecnologias e Conceitos
 
 O projecto terá como base os seguintes conceitos:
 
