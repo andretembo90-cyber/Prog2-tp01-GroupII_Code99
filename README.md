@@ -77,7 +77,7 @@ O projecto terá como base os seguintes conceitos:
 - 
 ---
 
-## 🏗️ Arquitectura Inicial do Sistema
+##  Arquitectura Inicial do Sistema
 
 A estrutura lógica será dividida em módulos independentes:
 
@@ -95,7 +95,7 @@ A arquitectura poderá ser expandida à medida que novas funcionalidades forem i
 
 ---
 
-## 👨‍💻 Equipa de Desenvolvimento
+##  Equipa de Desenvolvimento
 
 O projecto é desenvolvido por uma equipa de programadores com foco na aprendizagem contínua, colaboração e resolução de problemas.
 
@@ -134,7 +134,7 @@ A nossa equipa acredita que os melhores resultados são alcançados através da 
 
 ---
 
-## 📂 Estrutura Inicial do Repositório
+##  Estrutura Inicial do Repositório
 
 ```text
 
